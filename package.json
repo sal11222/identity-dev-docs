@@ -33,6 +33,6 @@
     "get-port": "^7.1.0",
     "prettier": "3.0.3",
     "puppeteer": "^24.16.2",
-    "serve-handler": "^6.1.5"
+    "serve-handler": "^6.1.7"
   }
 }
